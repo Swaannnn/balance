@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+
+@theme {
+    --color-main-white: #f7fff7;
+    --color-main-black: #070707;
+    --color-main-blue: #2f3061;
+    --color-main-yellow: #ffe66d;
+    --color-main-green: #16a249;
+    --color-main-red: #dc286a;
+
+    /* --text-xs: ;
+    --text-sm: ;
+    --text-md: ;
+    --text-lg: ;
+    --text-xl: ;
+    --text-2xl: ;
+    --text-3xl: ; */
+
+    /* --radius-sm: ;
+    --radius-md: ;
+    --radius-lg: ;
+    --radius-xl: ;
+    --radius-full: ; */
+}
